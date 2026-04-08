@@ -11,72 +11,51 @@
 <body>
     <!-- Provide a form where the user can enter song information: -->
     <article class="site-width">
-        <div class="holder">
+        <div class="widget"></div>
 
-        </div>
         <div class="widget">
-            <div class="holder">
 
-                <form class="wholeinputsection1" action="">
+            <div class="holder">
+                <div class="title">
                     <div class="inputsection">
-                        <label for="title">title</label>
-                        <input type="text" id="title">
+                            <label for="playlist">playlist:</label>
+                            <select onchange="alert()" name="playlist" id="playlist">
+                                <option value="workout">workout</option>
+                                <option value="study">study</option>
+                                <option value="party">party</option>
+                                <option value="driving">driving</option>
+                            </select>
+                        </div>
+                </div>
+                <div class="content">
+                    <form class="wholeinputsection1" action="">
+                        <h2>add song: </h2>
+                        <div class="inputsection">
+                            <label for="title">title</label>
+                            <input type="text" id="title">
+                        </div>
+                        <div class="inputsection">
+                            <label for="artist">artist</label>
+                            <input type="text" id="artist">
+                        </div>
+                        <div class="inputsection">
+                            <label for="length">length</label>
+                            <input type="text" id="length">
+                        </div>
+                        <div class="inputsection">
+                            <label for="albumimg">album image</label>
+                            <input type="text" id="albumimg">
+                        </div>
+                        
+                        <div class="inputsection">
+                            <button onclick="test()" class="button" type="button">submit</button>
+                        </div>
+                    </form>
+                    <div class="wholeinputsection2" id="playlistOutput">
+                        <h3 class="playlisttitle">playlisttitle</h3>
+                        
                     </div>
-                    <div class="inputsection">
-                        <label for="artist">artist</label>
-                        <input type="text" id="artist">
-                    </div>
-                    <div class="inputsection">
-                        <label for="length">length</label>
-                        <input type="text" id="length">
-                    </div>
-                    <div class="inputsection">
-                        <label for="albumimg">album image</label>
-                        <input type="text" id="albumimg">
-                    </div>
-                    <div class="inputsection">
-                        <label for="playlist">playlist</label>
-                        <select name="playlist" id="playlist">
-                            <option value="workout">workout</option>
-                            <option value="study">study</option>
-                            <option value="party">party</option>
-                            <option value="driving">driving</option>
-                        </select>
-                    </div>
-                    <div class="inputsection">
-                        <button onclick="alert()" class="button" type="button">submit</button>
-                    </div>
-                </form>
-                <form class="wholeinputsection2" action="">
-                    <div class="inputsection">
-                        <label for="title">title</label>
-                        <input type="text" id="title">
-                    </div>
-                    <div class="inputsection">
-                        <label for="artist">artist</label>
-                        <input type="text" id="artist">
-                    </div>
-                    <div class="inputsection">
-                        <label for="length">length</label>
-                        <input type="text" id="length">
-                    </div>
-                    <div class="inputsection">
-                        <label for="albumimg">album image</label>
-                        <input type="text" id="albumimg">
-                    </div>
-                    <div class="inputsection">
-                        <label for="playlist">playlist</label>
-                        <select name="playlist" id="playlist">
-                            <option value="workout">workout</option>
-                            <option value="study">study</option>
-                            <option value="party">party</option>
-                            <option value="driving">driving</option>
-                        </select>
-                    </div>
-                    <div class="inputsection">
-                        <button onclick="alert()" class="button" type="button">submit</button>
-                    </div>
-                </form>
+                </div>
             </div>
         </div>
     </article>

@@ -33,27 +33,35 @@ form {
     background-color: grey;
 
 }
-
+ input{
+    width: 100%;
+ }
 .wholeinputsection1 {
-
-   
+    
+   width: 100%;
     flex-direction: column;
     display: flex;
+    
 }
 
 .wholeinputsection2 {
 
-   
+   width: 100%;
     flex-direction: column;
     display: flex;
 }
 
 .inputsection {
-
     flex: 1;
-
     * {
         display: block;
+    }
+
+}
+.inputsection {
+    flex: 1;
+    * {
+        display: inline-block;
     }
 
 }
@@ -64,9 +72,13 @@ form {
     padding: 1em;
     background-color: pink;
     
-
-    display: flex;
+    .content{
+        display: flex;
     flex: 1
+    }
+    .title{
+        text-align: center;
+    }
 }
 .widget{
     
