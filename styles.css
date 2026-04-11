@@ -28,7 +28,7 @@ body {
     max-width: var(--site-width);
     margin: 2rem auto;
     padding: 0 1rem;
-    display: flex;
+
     gap: 1rem;
 }
 
@@ -263,4 +263,13 @@ select {
 
 #underline {
     border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.row{
+    display: flex;
+    gap: 1rem ;
+    flex-direction:row;
+}
+.col{
+    flex:1
 }
