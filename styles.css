@@ -9,6 +9,14 @@
     /* secondary */
     --site-width: 1000px;
     --typeface-body: sans-serif;
+    --slim: 170px;
+    --wide: 400px;
+}
+
+.songcard div {
+    font-size: 0.85rem;
+    width: var(--slim);
+
 }
 
 * {
@@ -183,11 +191,7 @@ h2 {
     border-radius: 4px;
 }
 
-.songcard div {
-    font-size: 0.85rem;
-    width: 180px;
 
-}
 
 /* responsive */
 @media (max-width: 650px) {
