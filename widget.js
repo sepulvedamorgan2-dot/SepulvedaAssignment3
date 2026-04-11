@@ -125,9 +125,9 @@ function listfunction() {
     eleToAdd.innerHTML = `<div class="songcard">
                             <img src="${albumimg.value}" alt="">
                             <div>
-                                <p>${title.value}</p>
+                                <p id="songtitle">${title.value}</p>
                                 <p>${artist.value}</p>
-                                <p>${slength.value}</p>
+                                <em id="length"> ${slength.value}</em>
                             </div>
                             
                         </div>`

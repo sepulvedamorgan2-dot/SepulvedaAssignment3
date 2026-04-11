@@ -1,200 +1,257 @@
 :root {
-  --color-dark: #f4f5f7;   /* main background */
-  --color-light: #1f2933;  /* text */
-  --color-link: #5aa9e6;   /* primary */
-  --color-accent: #7fc8a9; /* secondary */
---site-width: 1000px;
---typeface-body: sans-serif;
+    --color-dark: #f4f5f7;
+    /* main background */
+    --color-light: #1f2933;
+    /* text */
+    --color-link: #5aa9e6;
+    /* primary */
+    --color-accent: #7fc8a9;
+    /* secondary */
+    --site-width: 1000px;
+    --typeface-body: sans-serif;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  }
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
-background: var(--color-dark);
-color: var(--color-light);
-font-family: var(--typeface-body);
+    background: var(--color-dark);
+    color: var(--color-light);
+    font-family: var(--typeface-body);
 }
 
 /* layout */
 .site-width {
-max-width: var(--site-width);
-margin: 2rem auto;
-padding: 0 1rem;
-display: flex;
-gap: 1rem;
+    max-width: var(--site-width);
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    gap: 1rem;
 }
 
 /* widget */
 .widget {
-flex: 1;
-display: flex;
-flex-direction: column;
-background: var(--color-dark);
-border-radius: 16px;
-overflow: hidden;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: var(--color-dark);
+    border-radius: 16px;
+    overflow: hidden;
 }
 
 /* header */
 .title {
-padding: 1rem;
-text-align: center;
-background: var(--color-link);
-color: var(--color-dark);
-font-weight: 700;
-font-size: 1.5rem;
+    padding: 1rem;
+    text-align: center;
+    background: var(--color-link);
+    color: var(--color-dark);
+    font-weight: 700;
+    font-size: 1.5rem;
 }
 
 /* content wrapper */
 .widget .holder {
-padding: 1rem;
+    padding: 1rem;
+}
+
+.holder {
+    border: var(--color-link) 2px solid;
+    border-radius: 20px;
+    border-top: none;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
 }
 
 /* top control row */
 .topbar {
-display: flex;
-justify-content: flex-end;
-margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 0.75rem;
 }
 
 .topbar select {
-background: transparent;
-color: var(--color-light);
-border: 1px solid var(--color-light);
-padding: 0.3rem 0.6rem;
-border-radius: 6px;
+    background: transparent;
+    color: var(--color-light);
+    border: 1px solid var(--color-light);
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
 }
 
 /* layout split */
 .content {
-display: flex;
-gap: 1rem;
+    display: flex;
+    gap: 1rem;
 }
 
 /* equal columns */
 .wholeinputsection1,
 .wholeinputsection2 {
-flex: 1;
-min-width: 0;
+    flex: 1;
+
 }
 
 /* left side */
 .wholeinputsection1 {
-display: flex;
-flex-direction: column;
-gap: 0.6rem;
-min-width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    min-width: 40%;
+    width: 40%;
+    max-width: 40%;
 }
 
 /* right side */
 .wholeinputsection2 {
-display: none;
-flex-direction: column;
-overflow-y: auto;
-max-height: 350px;
+    display: none;
+    flex-direction: column;
+    overflow-y: auto;
+    max-height: 280px;
+    min-height: 100px;
 }
 
 #playlistOutput1 {
-display: flex;
+    display: flex;
 }
 
 /* text */
 h2 {
-font-size: 1.2rem;
-margin-bottom: 0.25rem;
+    margin-top: .3rem;
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+    text-align: center;
+    font-weight: 400;
 }
 
 .playlisttitle {
-margin-bottom: 0.5rem;
-font-size: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
 }
 
 /* inputs */
 .inputsection {
-display: flex;
-flex-direction: column;
-gap: 0.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
 }
 
 .inputsection label {
-font-size: 0.8rem;
+    font-size: 0.8rem;
 }
 
 .inputsection input {
-padding: 0.5rem;
-border: 1px solid var(--color-light);
-border-radius: 6px;
-background: #fff;
-background: var(--color-dark);
+    padding: 0.5rem;
+    border: 1px solid var(--color-light);
+    border-radius: 6px;
+    background: #fff;
+    background: var(--color-dark);
 }
 
 /* button */
 .button {
-padding: 0.6rem;
-background: var(--color-link);
-color: var(--color-dark);
-border: none;
-border-radius: 6px;
-font-weight: 600;
-cursor: pointer;
+    padding: 0.6rem;
+    background: var(--color-link);
+    color: var(--color-dark);
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
 }
 
 /* only hover effect */
 .button:hover {
-background: var(--color-accent);
-color: var(--color-light);
+    background: var(--color-accent);
+    color: var(--color-light);
 }
 
 /* songs */
 .songcard {
-display: flex;
-align-items: center;
-gap: 0.6rem;
-padding: 0.4rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: .25em;
+    
+
 }
 
 .songcard img {
-width: 45px;
-height: 45px;
-object-fit: cover;
-border-radius: 4px;
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 4px;
 }
 
 .songcard div {
-font-size: 0.85rem;
+    font-size: 0.85rem;
+    width: 100px;
+    
 }
 
 /* responsive */
-@media (max-width: 950px) {
-.site-width {
-flex-direction: column;
-}
+@media (max-width: 650px) {
+    .site-width {
+        flex-direction: column;
+    }
 
-.content {
-flex-direction: column;
-}
+    .wholeinputsection1 {
+        width: 100%;
+        max-width: 100%;
+        
+    }
+    #underline{
+        border-bottom: transparent;
+    }
+    .content {
+        flex-direction: column;
+    }
 }
 
 #playlist {
-  background: transparent;
-  color: var(--color-light);
-  border: 1px solid var(--color-light);
-  padding: 0.35rem 0.6rem;
-  border-radius: 6px;
-  font-size: 0.9rem;
-  font-family: inherit;
-  cursor: pointer;
-}
-#playlist:focus {
-  outline: none;
-  border-color: var(--color-link);
+    display: block;
+    margin: 0 auto;
+
+    background: transparent;
+    color: var(--color-light);
+    border: 1px solid var(--color-light);
+    padding: 0.35rem 4rem;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-family: inherit;
+    
+    margin-bottom: .5rem;
+    padding-left: 5rem;
 }
 
-/* dropdown options */
+#playlist:focus {
+    outline: none;
+    border-color: var(--color-link);
+}
+
 #playlist option {
-  background: var(--color-dark);  
-  color: var(--color-light);
+    background: var(--color-dark);
+    color: var(--color-light);
+}
+#songtitle{
+    font-weight: bold;
+}
+#songlength{
+    
+}
+
+
+body,
+.widget,
+.title,
+.button,
+input,
+select {
+  transition: 
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+#underline{
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
 }
