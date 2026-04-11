@@ -17,12 +17,7 @@
             <div class="title">
                 <div>
                     <label for="playlist">playlist:</label>
-                    <select onchange="swapPlaylist()" name="playlist" id="playlist">
-                        <option value="workout">workout</option>
-                        <option value="study">study</option>
-                        <option value="party">party</option>
-                        <option value="driving">driving</option>
-                    </select>
+
                 </div>
             </div>
             <div class="holder">
@@ -51,7 +46,12 @@
                         </div>
                     </form>
                     <div style="flex:1">
-                        <h2>Songs:</h2>
+                        <select onchange="swapPlaylist()" name="playlist" id="playlist">
+                            <option value="workout">workout</option>
+                            <option value="study">study</option>
+                            <option value="party">party</option>
+                            <option value="driving">driving</option>
+                        </select>
                         <div class="wholeinputsection2" id="playlistOutput1">
 
                         </div>

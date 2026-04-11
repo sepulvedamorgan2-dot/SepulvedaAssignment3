@@ -13,21 +13,24 @@ let playlistOutput = document.getElementById('playlistOutput')
 function listCheck() {
     if (playlistChoice.value === 'workout') {
         console.log(1)
-        document.documentElement.style.setProperty('--color-dark', 'red');
+        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput1')
 
 
     } else if (playlistChoice.value === 'study') {
         console.log(2)
-        document.documentElement.style.setProperty('--color-dark', 'orange');
+
+        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput2')
     } else if (playlistChoice.value === 'party') {
         console.log(3)
-        document.documentElement.style.setProperty('--color-dark', 'pink');
+
+        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput3')
     } else if (playlistChoice.value === 'driving') {
         console.log(4)
-        document.documentElement.style.setProperty('--color-dark', 'green');
+
+        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput4')
     }
 
@@ -41,7 +44,7 @@ function test() {
     listCheck();
     if (playlistChoice.value === 'workout') {
         console.log(1)
-        document.documentElement.style.setProperty('--color-dark', 'red');
+
         listfunction()
     } else if (playlistChoice.value === 'study') {
         console.log(1)
@@ -49,13 +52,13 @@ function test() {
     }
     else if (playlistChoice.value === 'party') {
         console.log(1)
-        document.documentElement.style.setProperty('--color-dark', 'red');
+
         listfunction()
         console.log(playlistOutput);
     }
     else if (playlistChoice.value === 'driving') {
         console.log(1)
-        document.documentElement.style.setProperty('--color-dark', 'red');
+
         listfunction()
 
         console.log(playlistOutput);
@@ -65,32 +68,51 @@ function test() {
 function swapPlaylist() {
     if (playlistChoice.value === 'workout') {
         console.log(1)
-        document.documentElement.style.setProperty('--color-dark', 'red');
-        playlistOutput = document.getElementById('playlistOutput1').style.display = 'block'
+        document.documentElement.style.setProperty('--color-dark', '#f7f4f2');
+        document.documentElement.style.setProperty('--color-light', '#2d2a26');
+        document.documentElement.style.setProperty('--color-link', '#e76f51');
+        document.documentElement.style.setProperty('--color-accent', '#f4a261');
+
+        playlistOutput = document.getElementById('playlistOutput1').style.display = 'flex'
         playlistOutput = document.getElementById('playlistOutput2').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput3').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput4').style.display = 'none'
+
     } else if (playlistChoice.value === 'study') {
         console.log(2)
-        document.documentElement.style.setProperty('--color-dark', 'orange');
+        document.documentElement.style.setProperty('--color-dark', '#f3f6f9');
+        document.documentElement.style.setProperty('--color-light', '#243447');
+        document.documentElement.style.setProperty('--color-link', '#6c8ebf');
+        document.documentElement.style.setProperty('--color-accent', '#a3b8cc');
+
         playlistOutput = document.getElementById('playlistOutput1').style.display = 'none'
-        playlistOutput = document.getElementById('playlistOutput2').style.display = 'block'
+        playlistOutput = document.getElementById('playlistOutput2').style.display = 'flex'
         playlistOutput = document.getElementById('playlistOutput3').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput4').style.display = 'none'
+
     } else if (playlistChoice.value === 'party') {
         console.log(3)
-        document.documentElement.style.setProperty('--color-dark', 'pink');
+        document.documentElement.style.setProperty('--color-dark', '#fdf4f8');
+        document.documentElement.style.setProperty('--color-light', '#3a2e39');
+        document.documentElement.style.setProperty('--color-link', '#d291bc');
+        document.documentElement.style.setProperty('--color-accent', '#f7aef8');
+
         playlistOutput = document.getElementById('playlistOutput1').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput2').style.display = 'none'
-        playlistOutput = document.getElementById('playlistOutput3').style.display = 'block'
+        playlistOutput = document.getElementById('playlistOutput3').style.display = 'flex'
         playlistOutput = document.getElementById('playlistOutput4').style.display = 'none'
+
     } else if (playlistChoice.value === 'driving') {
         console.log(4)
-        document.documentElement.style.setProperty('--color-dark', 'green');
+        document.documentElement.style.setProperty('--color-dark', '#f2f7f9');
+        document.documentElement.style.setProperty('--color-light', '#1f2d3a');
+        document.documentElement.style.setProperty('--color-link', '#5dade2');
+        document.documentElement.style.setProperty('--color-accent', '#a9d6e5');
+
         playlistOutput = document.getElementById('playlistOutput1').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput2').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput3').style.display = 'none'
-        playlistOutput = document.getElementById('playlistOutput4').style.display = 'block'
+        playlistOutput = document.getElementById('playlistOutput4').style.display = 'flex'
     }
 
 }
