@@ -21,36 +21,38 @@
     </div>
     <div class="holder">
         <div class="content">
-            <form class="wholeinputsection1" action="">
+            <form class="wholeinputsection1" onsubmit="test(); return false;">
                 <div id="underline">
                 <h2>Add Song</h2>
                 </div>
 
                 <div class="inputsection">
                     <label for="title">Title</label>
-                    <input type="text" id="title">
+                    <input type="text" id="title" required>
                 </div>
 
                 <div class="inputsection">
                     <label for="artist">Artist</label>
-                    <input type="text" id="artist">
+                    <input type="text" id="artist" required>
                 </div>
 
                 <div class="inputsection">
                     <label for="length">Length</label>
-                    <input type="text" id="length">
+                    <input type="text" id="length" required>
                 </div>
 
                 <div class="inputsection">
                     <label for="albumimg">Album Image</label>
-                    <input type="text" id="albumimg">
+                    <input type="text" id="albumimg" required>
                 </div>
 
                 <div class="inputsection">
-                    <button onclick="test()" class="button" type="button">Submit</button>
+                    <button onsubmit="test()" class="button" type="submit">Submit</button>
                 </div>
             </form>
-
+            <div class="invis-divider">
+            
+            </div>
             <div style="flex:1">
                 <div id="underline">
                 <select onchange="swapPlaylist()" name="playlist" id="playlist">
