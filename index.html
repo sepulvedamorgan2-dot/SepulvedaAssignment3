@@ -14,18 +14,18 @@
         <div class="widget"></div>
 
         <div class="widget">
-            <div class="holder">
-                <div class="title">
-                    <div class="inputsection">
-                            <label for="playlist">playlist:</label>
-                            <select onchange="swapPlaylist()" name="playlist" id="playlist">
-                                <option value="workout">workout</option>
-                                <option value="study">study</option>
-                                <option value="party">party</option>
-                                <option value="driving">driving</option>
-                            </select>
-                        </div>
+            <div class="title">
+                    <div>
+                        <label for="playlist">playlist:</label>
+                        <select onchange="swapPlaylist()" name="playlist" id="playlist">
+                            <option value="workout">workout</option>
+                            <option value="study">study</option>
+                            <option value="party">party</option>
+                            <option value="driving">driving</option>
+                        </select>
+                    </div>
                 </div>
+            <div class="holder">
                 <div class="content">
                     <form class="wholeinputsection1" action="">
                         <h2>add song: </h2>
@@ -45,22 +45,22 @@
                             <label for="albumimg">album image</label>
                             <input type="text" id="albumimg">
                         </div>
-                        
+
                         <div class="inputsection">
                             <button onclick="test()" class="button" type="button">submit</button>
                         </div>
                     </form>
                     <div class="wholeinputsection2" id="playlistOutput1">
                         <h3 class="playlisttitle">playlisttitle</h3>
-                        
+
                     </div>
                     <div class="wholeinputsection2" id="playlistOutput2">
                         <h3 class="playlisttitle">playlisttitle</h3>
-                        
+
                     </div>
                     <div class="wholeinputsection2" id="playlistOutput3">
                         <h3 class="playlisttitle">playlisttitle</h3>
-                        
+
                     </div>
                     <div class="wholeinputsection2" id="playlistOutput4">
                         <h3 class="playlisttitle">playlisttitle</h3>
@@ -71,7 +71,8 @@
         </div>
     </article>
     <script src="widget.js"></script>
-    <script>        playlistOutput = document.getElementById('playlistOutput2').style.display = 'none'
+    <script>playlistOutput = document.getElementById('playlistOutput1').style.display = 'block'
+        playlistOutput = document.getElementById('playlistOutput2').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput3').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput4').style.display = 'none'</script>
 </body>
