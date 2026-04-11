@@ -107,6 +107,7 @@ function listfunction() {
                                 <p>${artist.value}</p>
                                 <p>${slength.value}</p>
                             </div>
+                            
                         </div>`
     playlistOutput.append(eleToAdd)
     console.log(playlistOutput);
