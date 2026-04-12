@@ -80,11 +80,10 @@ function swapPlaylist() {
 
     } else if (playlistChoice.value === 'study') {
         console.log(2)
-        document.documentElement.style.setProperty('--color-dark', '#f3f6f9');
-        document.documentElement.style.setProperty('--color-light', '#243447');
-        document.documentElement.style.setProperty('--color-link', '#6c8ebf');
-        document.documentElement.style.setProperty('--color-accent', '#a3b8cc');
-
+        document.documentElement.style.setProperty('--color-dark', '#fdf4f8');   // soft pink background
+        document.documentElement.style.setProperty('--color-light', '#2f2430');  // deeper text (more contrast)
+        document.documentElement.style.setProperty('--color-link', '#c084b3');   // muted mauve (less neon)
+        document.documentElement.style.setProperty('--color-accent', '#f6a6c1'); // warm pink accent   // soft golden yellow
         playlistOutput = document.getElementById('playlistOutput1').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput2').style.display = 'flex'
         playlistOutput = document.getElementById('playlistOutput3').style.display = 'none'

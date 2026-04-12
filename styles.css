@@ -1,12 +1,8 @@
 :root {
     --color-dark: #f4f5f7;
-    /* main background */
     --color-light: #1f2933;
-    /* text */
     --color-link: #5aa9e6;
-    /* primary */
     --color-accent: #7fc8a9;
-    /* secondary */
     --site-width: 1000px;
     --typeface-body: sans-serif;
     --slim: 170px;
@@ -15,8 +11,7 @@
 
 .songcard div {
     font-size: 0.85rem;
-    width: var(--slim);
-
+    overflow-wrap: break-word;
 }
 
 * {
@@ -31,16 +26,13 @@ body {
     font-family: var(--typeface-body);
 }
 
-/* layout */
 .site-width {
     max-width: var(--site-width);
     margin: 2rem auto;
     padding: 0 1rem;
-
     gap: 1rem;
 }
 
-/* widget */
 .widget {
     margin: 1rem 0 1rem 0;
     flex: 1;
@@ -51,7 +43,6 @@ body {
     overflow: hidden;
 }
 
-/* header */
 .title {
     padding: 1rem;
     text-align: center;
@@ -61,7 +52,6 @@ body {
     font-size: 1.5rem;
 }
 
-/* content wrapper */
 .widget .holder {
     padding: 1rem;
 }
@@ -74,7 +64,6 @@ body {
     border-top-right-radius: 0;
 }
 
-/* top control row */
 .topbar {
     display: flex;
     justify-content: flex-end;
@@ -89,20 +78,16 @@ body {
     border-radius: 6px;
 }
 
-/* layout split */
 .content {
     display: flex;
-    gap: 1rem;
+    gap: .5rem;
 }
 
-/* equal columns */
 .wholeinputsection1,
 .wholeinputsection2 {
     flex: 1;
-
 }
 
-/* left side */
 .wholeinputsection1 {
     display: flex;
     flex-direction: column;
@@ -112,7 +97,6 @@ body {
     max-width: 40%;
 }
 
-/* right side */
 .wholeinputsection2 {
     display: none;
     flex-direction: column;
@@ -125,7 +109,6 @@ body {
     display: flex;
 }
 
-/* text */
 h2 {
     margin-top: .3rem;
     font-size: 1.45rem;
@@ -139,7 +122,6 @@ h2 {
     font-size: 1rem;
 }
 
-/* inputs */
 .inputsection {
     display: flex;
     flex-direction: column;
@@ -158,7 +140,6 @@ h2 {
     background: var(--color-dark);
 }
 
-/* button */
 .button {
     padding: 0.6rem;
     background: var(--color-link);
@@ -169,25 +150,19 @@ h2 {
     cursor: pointer;
 }
 
-/* only hover effect */
 .button:hover {
     background: var(--color-accent);
     color: var(--color-light);
 }
 
-/* songs */
 .songcard {
-    display: flex;
-    align-items: center;
+    display:inline-flex;
     gap: 0.6rem;
     padding: .25em;
-
-
 }
 
 .col {
     flex: 1;
-    display: flex;
 }
 
 .songcard img {
@@ -195,6 +170,7 @@ h2 {
     height: 55px;
     object-fit: cover;
     border-radius: 4px;
+    min-width: 55px;
 }
 
 .row {
@@ -203,7 +179,13 @@ h2 {
     flex-direction: row;
 }
 
-/* responsive */
+.invis-divider {
+    width: 140%;
+    border-right: 2px var(--color-link) solid;
+    margin: -2rem 0 -2rem 0;
+    flex: 0;
+}
+
 @media (max-width: 650px) {
     .site-width {
         flex-direction: column;
@@ -212,7 +194,6 @@ h2 {
     .wholeinputsection1 {
         width: 100%;
         max-width: 100%;
-
     }
 
     #underline {
@@ -230,17 +211,13 @@ h2 {
     }
 
     .row {
-
-
         flex-direction: column;
-
     }
 }
 
 #playlist {
     display: block;
     margin: 0 auto;
-
     background: transparent;
     color: var(--color-light);
     border: 1px solid var(--color-light);
@@ -248,8 +225,7 @@ h2 {
     border-radius: 6px;
     font-size: 1.2rem;
     font-family: inherit;
-
-    margin-bottom: .5rem;
+    margin-bottom: .35rem;
     padding-left: 5rem;
 }
 
@@ -269,7 +245,6 @@ h2 {
 
 #songlength {}
 
-
 body,
 .widget,
 .title,
@@ -286,16 +261,13 @@ select {
     border-bottom: 1px solid rgba(0, 0, 0, 0.15);
 }
 
-
-
 .header {
     background-color: var(--color-link);
     section{
-max-width: var(--site-width);
-    margin: 1rem auto;
-    padding: 0 1rem;
-
-    gap: 1rem;
+        max-width: var(--site-width);
+        margin: 1rem auto;
+        padding: 0 1rem;
+        gap: 1rem;
     }
     margin: -.5rem 0 0rem 0;
     padding: .5rem;

@@ -18,69 +18,78 @@
     <article class="site-width">
         <div class="row">
             <div class="col">
-                <p>dnnnnnnnnnnn</p>
-                <p>dnnnnnnnnnnn</p>
-                <p>dnnnnnnnnnnn</p>
-                <p>dnnnnnnnnnnn</p>
+                <h2>Playlist Builder</h2>
+                <p>
+                    This playlist widget allows users to easily create and organize their favorite songs into different
+                    categories. By entering basic information like the song title, artist, length, and album image,
+                    users can quickly build personalized playlists tailored to different moods or activities such as
+                    working out, studying, or driving. The clean layout keeps everything simple and easy to use.
+                </p>
+                <p>
+                    The widget also demonstrates how dynamic content can be updated on a webpage using JavaScript. When
+                    a user adds a song, it instantly appears in the selected playlist without needing to refresh the
+                    page. This makes the experience feel interactive and responsive, while also showcasing how front-end
+                    development techniques can be used to manage and display data in real time.
+                </p>
             </div>
-            <div class="widget">
-                <div class="title">
-                    <div>
-                        <label for="playlist">YourPlaylist</label>
-                    </div>
-                </div>
-                <div class="holder">
-                    <div class="content">
-                        <form class="wholeinputsection1" onsubmit="test(); return false;">
-                            <div id="underline">
-                                <h2>Add Song</h2>
-                            </div>
-
-                            <div class="inputsection">
-                                <label for="title">Title</label>
-                                <input type="text" id="title" required>
-                            </div>
-
-                            <div class="inputsection">
-                                <label for="artist">Artist</label>
-                                <input type="text" id="artist" required>
-                            </div>
-
-                            <div class="inputsection">
-                                <label for="length">Length</label>
-                                <input type="text" id="length" required>
-                            </div>
-
-                            <div class="inputsection">
-                                <label for="albumimg">Album Image</label>
-                                <input type="text" id="albumimg" required>
-                            </div>
-
-                            <div class="inputsection">
-                                <button onsubmit="test()" class="button" type="submit">Submit</button>
-                            </div>
-                        </form>
-                        <div class="invis-divider">
-
-                        </div>
-                        <div style="flex:1">
-                            <div id="underline">
-                                <select onchange="swapPlaylist()" name="playlist" id="playlist">
-                                    <option value="workout">Workout</option>
-                                    <option value="study">Study</option>
-                                    <option value="party">Party</option>
-                                    <option value="driving">Driving</option>
-                                </select>
-                            </div>
-
-                            <div class="wholeinputsection2" id="playlistOutput1"></div>
-                            <div class="wholeinputsection2" id="playlistOutput2"></div>
-                            <div class="wholeinputsection2" id="playlistOutput3"></div>
-                            <div class="wholeinputsection2" id="playlistOutput4"></div>
+                <div class="widget">
+                    <div class="title">
+                        <div>
+                            <label for="playlist">YourPlaylist</label>
                         </div>
                     </div>
+                    <div class="holder">
+                        <div class="content">
+                            <form class="wholeinputsection1" onsubmit="test(); return false;">
+                                <div id="underline">
+                                    <h2>Add Song</h2>
+                                </div>
+
+                                <div class="inputsection">
+                                    <label for="title">Title</label>
+                                    <input type="text" id="title" required>
+                                </div>
+
+                                <div class="inputsection">
+                                    <label for="artist">Artist</label>
+                                    <input type="text" id="artist" required>
+                                </div>
+
+                                <div class="inputsection">
+                                    <label for="length">Length</label>
+                                    <input type="text" id="length" required>
+                                </div>
+
+                                <div class="inputsection">
+                                    <label for="albumimg">Album Image</label>
+                                    <input type="text" id="albumimg" required>
+                                </div>
+
+                                <div class="inputsection">
+                                    <button onsubmit="test()" class="button" type="submit">Submit</button>
+                                </div>
+                            </form>
+                            <div class="invis-divider">
+
+                            </div>
+                            <div style="flex:1">
+                                <div id="underline">
+                                    <select onchange="swapPlaylist()" name="playlist" id="playlist">
+                                        <option value="workout">Workout</option>
+                                        <option value="study">Study</option>
+                                        <option value="party">Party</option>
+                                        <option value="driving">Driving</option>
+                                    </select>
+                                </div>
+
+                                <div class="wholeinputsection2" id="playlistOutput1"></div>
+                                <div class="wholeinputsection2" id="playlistOutput2"></div>
+                                <div class="wholeinputsection2" id="playlistOutput3"></div>
+                                <div class="wholeinputsection2" id="playlistOutput4"></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
         </div>
         <div class="row">
