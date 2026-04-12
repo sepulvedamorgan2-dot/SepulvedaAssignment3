@@ -42,6 +42,7 @@ body {
 
 /* widget */
 .widget {
+    margin: 1rem 0 1rem 0;
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -184,6 +185,11 @@ h2 {
 
 }
 
+.col {
+    flex: 1;
+    display: flex;
+}
+
 .songcard img {
     width: 55px;
     height: 55px;
@@ -191,7 +197,11 @@ h2 {
     border-radius: 4px;
 }
 
-
+.row {
+    display: flex;
+    gap: 1rem;
+    flex-direction: row;
+}
 
 /* responsive */
 @media (max-width: 650px) {
@@ -217,6 +227,13 @@ h2 {
         width: 120%;
         border-bottom: 2px var(--color-link) solid;
         margin: 0 0 0 -3rem;
+    }
+
+    .row {
+
+
+        flex-direction: column;
+
     }
 }
 
@@ -269,11 +286,18 @@ select {
     border-bottom: 1px solid rgba(0, 0, 0, 0.15);
 }
 
-.row{
-    display: flex;
-    gap: 1rem ;
-    flex-direction:row;
-}
-.col{
-    flex:1
+
+
+.header {
+    background-color: var(--color-link);
+    section{
+max-width: var(--site-width);
+    margin: 1rem auto;
+    padding: 0 1rem;
+
+    gap: 1rem;
+    }
+    margin: -.5rem 0 0rem 0;
+    padding: .5rem;
+    color: var(--color-light);
 }
