@@ -7,9 +7,19 @@ class Song {
     }
 }
 
-
 const playlistChoice = document.getElementById('playlist')
 let playlistOutput = document.getElementById('playlistOutput')
+const title = document.getElementById('title')
+const artist = document.getElementById('artist')
+const slength = document.getElementById('length')
+const albumimg = document.getElementById('albumimg')
+
+function widget() {
+    listCheck();
+    listfunction()
+    console.log(playlistOutput);
+}
+
 function listCheck() {
     if (playlistChoice.value === 'workout') {
         console.log(1)
@@ -35,36 +45,6 @@ function listCheck() {
     }
 
 }
-const title = document.getElementById('title')
-const artist = document.getElementById('artist')
-const slength = document.getElementById('length')
-const albumimg = document.getElementById('albumimg')
-
-function test() {
-    listCheck();
-    if (playlistChoice.value === 'workout') {
-        console.log(1)
-
-        listfunction()
-    } else if (playlistChoice.value === 'study') {
-        console.log(1)
-        listfunction();
-    }
-    else if (playlistChoice.value === 'party') {
-        console.log(1)
-
-        listfunction()
-        console.log(playlistOutput);
-    }
-    else if (playlistChoice.value === 'driving') {
-        console.log(1)
-
-        listfunction()
-
-        console.log(playlistOutput);
-    }
-}
-
 function swapPlaylist() {
     if (playlistChoice.value === 'workout') {
         console.log(1)
@@ -80,10 +60,10 @@ function swapPlaylist() {
 
     } else if (playlistChoice.value === 'study') {
         console.log(2)
-        document.documentElement.style.setProperty('--color-dark', '#fdf4f8');   // soft pink background
-        document.documentElement.style.setProperty('--color-light', '#2f2430');  // deeper text (more contrast)
-        document.documentElement.style.setProperty('--color-link', '#c084b3');   // muted mauve (less neon)
-        document.documentElement.style.setProperty('--color-accent', '#f6a6c1'); // warm pink accent   // soft golden yellow
+        document.documentElement.style.setProperty('--color-dark', '#fdf4f8');  
+        document.documentElement.style.setProperty('--color-light', '#2f2430');
+        document.documentElement.style.setProperty('--color-link', '#c084b3');   
+        document.documentElement.style.setProperty('--color-accent', '#f6a6c1');
         playlistOutput = document.getElementById('playlistOutput1').style.display = 'none'
         playlistOutput = document.getElementById('playlistOutput2').style.display = 'flex'
         playlistOutput = document.getElementById('playlistOutput3').style.display = 'none'
