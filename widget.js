@@ -23,28 +23,38 @@ function widget() {
 function listCheck() {
     if (playlistChoice.value === 'workout') {
         console.log(1)
-        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput1')
-
-
     } else if (playlistChoice.value === 'study') {
         console.log(2)
-
-        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput2')
     } else if (playlistChoice.value === 'party') {
         console.log(3)
-
-        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput3')
     } else if (playlistChoice.value === 'driving') {
         console.log(4)
-
-        swapPlaylist()
         playlistOutput = document.getElementById('playlistOutput4')
     }
 
 }
+
+function listfunction() {
+    console.log(1)
+    const inputtedSong = new Song(title.value, artist.value, slength.value, albumimg.value)
+    const eleToAdd = document.createElement('div')
+    console.log(inputtedSong);
+    eleToAdd.innerHTML = `<div class="songcard">
+                            <img src="${albumimg.value}" alt="">
+                            <div>
+                                <p id="songtitle">${title.value}</p>
+                                <p>${artist.value}</p>
+                                <em id="length"> ${slength.value}</em>
+                            </div>
+                            
+                        </div>`
+    playlistOutput.append(eleToAdd)
+    console.log(playlistOutput);
+}
+
 function swapPlaylist() {
     if (playlistChoice.value === 'workout') {
         console.log(1)
@@ -96,20 +106,3 @@ function swapPlaylist() {
 
 }
 
-function listfunction() {
-    console.log(1)
-    const inputtedSong = new Song(title.value, artist.value, slength.value, albumimg.value)
-    const eleToAdd = document.createElement('div')
-    console.log(inputtedSong);
-    eleToAdd.innerHTML = `<div class="songcard">
-                            <img src="${albumimg.value}" alt="">
-                            <div>
-                                <p id="songtitle">${title.value}</p>
-                                <p>${artist.value}</p>
-                                <em id="length"> ${slength.value}</em>
-                            </div>
-                            
-                        </div>`
-    playlistOutput.append(eleToAdd)
-    console.log(playlistOutput);
-}
